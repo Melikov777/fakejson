@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posts Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+
+<h1>Posts Dashboard</h1>
+
+<div class="actions">
+    <button class="load-btn" id="loadBtn">
+        <span id="btnText">Get All Posts</span>
+        <span class="spinner" id="spinner"></span>
+    </button>
+</div>
+
+<div class="container" id="posts"></div>
+
+<div class="detail-overlay" id="detailOverlay">
+    <div class="detail-card">
+        <button class="close-btn" id="closeBtn">×</button>
+        <div id="detailContent">Yüklənir...</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
